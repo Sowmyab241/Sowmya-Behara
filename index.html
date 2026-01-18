@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Professional Name</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-main: #1a1a1a;
+            --text-muted: #666666;
+            --accent: #0070f3;
+            --border: #eaeaea;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 80px 24px;
+        }
+
+        /* Hero Section */
+        #hero {
+            margin-bottom: 100px;
+        }
+
+        #hero h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 32px;
+            margin-top: 40px;
+        }
+
+        .intro-item h3 {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 8px;
+        }
+
+        .intro-item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Services / Details Section */
+        .section-title {
+            font-size: 1.25rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 12px;
+            margin-bottom: 32px;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        @media (max-width: 600px) {
+            .card-grid { grid-template-columns: 1fr; }
+            #hero h1 { font-size: 2rem; }
+        }
+
+        .card {
+            padding: 24px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            transition: border-color 0.2s;
+        }
+
+        .card:hover {
+            border-color: var(--text-main);
+        }
+
+        /* FAQ/Link Styles */
+        .link-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .link-list li {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            cursor: pointer;
+        }
+
+        .link-list li:hover {
+            color: var(--accent);
+        }
+
+        footer {
+            margin-top: 100px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <section id="hero">
+            <h1>Hello 👋 I'm [Name],<br>a builder of products and systems.</h1>
+            <div class="intro-grid">
+                <div class="intro-item">
+                    <h3>Builder</h3>
+                    <p>I design and ship tools that solve complex data problems.</p>
+                </div>
+                <div class="intro-item">
+                    <h3>Bridge</h3>
+                    <p>I connect technical teams with business goals and users.</p>
+                </div>
+                <div class="intro-item">
+                    <h3>Craft</h3>
+                    <p>I focus on the subtle details that make software feel reliable.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2 class="section-title">What I do</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Product Design</h4>
+                    <p>Creating intuitive flows for complex enterprise applications.</p>
+                </div>
+                <div class="card">
+                    <h4>AI Workflows</h4>
+                    <p>Integrating LLMs and automation into existing business logic.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" style="margin-top: 80px;">
+            <h2 class="section-title">Common Questions</h2>
+            <ul class="link-list">
+                <li>How do you work with teams? <span>+</span></li>
+                <li>What is your typical project timeline? <span>+</span></li>
+                <li>Are you open to new projects? <span>+</span></li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2024 [Your Name]. Built with a focus on legibility.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
